@@ -1,4 +1,6 @@
 PC1 - AP - STA(WLAN,LAN) - PC2
+AP = DWB4054
+STA = DWS4000
 
 ```
 PC1
