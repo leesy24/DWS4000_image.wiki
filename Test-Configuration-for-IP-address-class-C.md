@@ -1,6 +1,6 @@
 PC1 - AP - STA(WLAN,LAN) - PC2
-* AP = DWB4054
-* STA = DWS4000
+* AP = DWB4054 - [DWB4054_C-class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWB4054_C-class.pmc)
+* STA = DWS4000 - [DWS4000_C-Class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWS4000_C-Class.pmc)
 
 ```
 PC1
@@ -29,6 +29,3 @@ PC2
    GW : 192.168.5.254
    DNS : 0.0.0.0
 ```
-
-[DWB4054_C-class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWB4054_C-class.pmc)
-[DWS4000_C-Class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWS4000_C-Class.pmc)
