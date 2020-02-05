@@ -29,3 +29,5 @@ PC2
    GW : 10.1.101.1
    DNS : 0.0.0.0
 ```
+
+[DWB4054_B-class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWB4054_B-class.pmc)

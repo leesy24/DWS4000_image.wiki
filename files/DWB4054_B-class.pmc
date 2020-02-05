@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pmc>
+<pmc version="1.0">
+    <log path=""/>
+    <target>
+        <address>10.1.101.2</address>
+        <timeout>1000</timeout>
+        <log level="change_state_only">enabled</log>
+        <sounds>disabled</sounds>
+        <position>4</position>
+    </target>
+    <target>
+        <address>10.1.11.101</address>
+        <timeout>1000</timeout>
+        <log level="change_state_only">enabled</log>
+        <sounds>disabled</sounds>
+        <position>1</position>
+    </target>
+    <target>
+        <address>10.1.101.1</address>
+        <timeout>1000</timeout>
+        <log level="change_state_only">enabled</log>
+        <sounds>disabled</sounds>
+        <position>3</position>
+    </target>
+    <target>
+        <address>10.1.1.101</address>
+        <timeout>1000</timeout>
+        <log level="change_state_only">enabled</log>
+        <sounds>disabled</sounds>
+        <position>2</position>
+    </target>
+    <target>
+        <address>10.1.1.1</address>
+        <timeout>1000</timeout>
+        <log level="change_state_only">enabled</log>
+        <sounds>disabled</sounds>
+        <position>0</position>
+    </target>
+</pmc>
