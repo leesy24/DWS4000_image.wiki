@@ -31,3 +31,4 @@ PC2
 ```
 
 [DWB4054_B-class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWB4054_B-class.pmc)
+[DWS4000_B-Class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWS4000_B-Class.pmc)
