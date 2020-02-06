@@ -1,6 +1,6 @@
 PC1 - AP - STA(WLAN,LAN) - PC2
 * AP = DWB4054 - [DWB4054_C-class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWB4054_C-class.pmc)
-* STA = DWS4000 - [DWS4000_C-Class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWS4000_C-Class.pmc)
+* STA = DWS4000 with parprouted is N - [DWS4000_C-Class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWS4000_C-Class.pmc)
 
 ```
 PC1
