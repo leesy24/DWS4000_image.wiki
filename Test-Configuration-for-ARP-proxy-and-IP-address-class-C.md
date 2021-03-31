@@ -1,5 +1,6 @@
-PC1 - AP - STA(WLAN,LAN) - PC2
-* AP = DWB4054 - [DWB4054_C-class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWB4054_C-class.pmc)
+PC1 - AP1 or AP2 - STA(WLAN,LAN) - PC2
+* AP1 = DWB4054 - [DWB4054_C-class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWB4054_C-class.pmc)
+* AP2 = DWB4054 - [DWB4054_C-class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWB4054_C-class.pmc)
 * STA = DWS4000 with parprouted is N - [DWS4000_C-Class.pmc for GUI_Ping_Monitor-1.0.64-win32](files/DWS4000_C-Class.pmc)
 
 (침고) PC2에 설치된 네트워크 인터페이스 카드(NIC)가 한장이 아닐결우 데스트에 이용하는 NIC의 매트릭을 최소값(예: 1)으로 설정한다.
@@ -10,8 +11,13 @@ PC1
    Mask : 255.255.255.0
    GW : 0.0.0.0
    DNS : 0.0.0.0
-AP
+AP1
    IP : 192.168.5.181
+   Mask : 255.255.255.0
+   GW : 0.0.0.0
+   DNS : 0.0.0.0
+AP2
+   IP : 192.168.5.182
    Mask : 255.255.255.0
    GW : 0.0.0.0
    DNS : 0.0.0.0
