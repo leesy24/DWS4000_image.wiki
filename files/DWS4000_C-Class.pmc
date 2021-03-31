@@ -3,6 +3,27 @@
 <pmc version="1.0">
     <log path=""/>
     <target>
+        <address>192.168.5.250</address>
+        <timeout>1000</timeout>
+        <log level="change_state_only">disabled</log>
+        <sounds>disabled</sounds>
+        <position>0</position>
+    </target>
+    <target>
+        <address>192.168.5.1</address>
+        <timeout>1000</timeout>
+        <log level="change_state_only">disabled</log>
+        <sounds>disabled</sounds>
+        <position>5</position>
+    </target>
+    <target>
+        <address>192.168.5.127</address>
+        <timeout>1000</timeout>
+        <log level="change_state_only">disabled</log>
+        <sounds>disabled</sounds>
+        <position>2</position>
+    </target>
+    <target>
         <address>192.168.5.181</address>
         <timeout>1000</timeout>
         <log level="change_state_only">disabled</log>
@@ -17,24 +38,10 @@
         <position>1</position>
     </target>
     <target>
-        <address>192.168.5.1</address>
+        <address>192.168.5.182</address>
         <timeout>1000</timeout>
         <log level="change_state_only">disabled</log>
         <sounds>disabled</sounds>
         <position>4</position>
-    </target>
-    <target>
-        <address>192.168.5.250</address>
-        <timeout>1000</timeout>
-        <log level="change_state_only">disabled</log>
-        <sounds>disabled</sounds>
-        <position>0</position>
-    </target>
-    <target>
-        <address>192.168.5.127</address>
-        <timeout>1000</timeout>
-        <log level="change_state_only">disabled</log>
-        <sounds>disabled</sounds>
-        <position>2</position>
     </target>
 </pmc>
