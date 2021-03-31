@@ -3,14 +3,9 @@
 C:\Windows\system32>route print
 ===========================================================================
 인터페이스 목록
- 12...20 18 07 20 a4 80 ......Realtek USB GbE Family Controller
+...
  16...00 e0 4c 68 a9 13 ......Realtek USB FE Family Controller
-  9...0a 00 27 00 00 09 ......VirtualBox Host-Only Ethernet Adapter
-  6...e8 f4 08 8e 1f 3f ......Microsoft Wi-Fi Direct Virtual Adapter
-  4...ea f4 08 8e 1f 3e ......Microsoft Wi-Fi Direct Virtual Adapter #2
- 18...e8 f4 08 8e 1f 3e ......Intel(R) Wi-Fi 6 AX201 160MHz
-  5...e8 f4 08 8e 1f 42 ......Bluetooth Device (Personal Area Network)
-  1...........................Software Loopback Interface 1
+...
 ===========================================================================
 
 IPv4 경로 테이블
@@ -73,14 +68,9 @@ C:\Windows\system32>route add 192.168.5.0 mask 255.255.255.0 192.168.5.250 metri
 C:\Windows\system32>route print
 ===========================================================================
 인터페이스 목록
- 12...20 18 07 20 a4 80 ......Realtek USB GbE Family Controller
+...
  16...00 e0 4c 68 a9 13 ......Realtek USB FE Family Controller
-  9...0a 00 27 00 00 09 ......VirtualBox Host-Only Ethernet Adapter
-  6...e8 f4 08 8e 1f 3f ......Microsoft Wi-Fi Direct Virtual Adapter
-  4...ea f4 08 8e 1f 3e ......Microsoft Wi-Fi Direct Virtual Adapter #2
- 18...e8 f4 08 8e 1f 3e ......Intel(R) Wi-Fi 6 AX201 160MHz
-  5...e8 f4 08 8e 1f 42 ......Bluetooth Device (Personal Area Network)
-  1...........................Software Loopback Interface 1
+...
 ===========================================================================
 
 IPv4 경로 테이블
